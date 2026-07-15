@@ -1,0 +1,41 @@
+# ---------------------------------------------------------------------------
+# PRIVATE — never commit. This repo is public.
+# ---------------------------------------------------------------------------
+# Real motivation, homelab host mapping, anything not for the internet.
+PRIVATE.md
+*.private.md
+docs/private/
+
+# The packing zip this project arrived in, and the bootstrap script that
+# unpacked it. Setup material, not product. Kept on disk, out of the repo.
+digit.zip
+bootstrap.md
+
+# ---------------------------------------------------------------------------
+# Usual suspects
+# ---------------------------------------------------------------------------
+.DS_Store
+.env
+.env.*
+*.log
+
+# Python (arriving at M0)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.egg-info/
+
+# Datasets, checkpoints, recordings — large, and they belong on the Hub
+data/
+datasets/
+outputs/
+checkpoints/
+*.mp4
+*.parquet
+*.safetensors
+*.ckpt
+
+# Calibration is machine-specific — keyed to a physical robot, not to the repo
+calibration/
+*.calib.json
