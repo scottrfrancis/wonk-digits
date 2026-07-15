@@ -100,6 +100,29 @@ kept as written — they're the reasoning trail, not the current truth. **Where 
 companion document and `SPEC.md` disagree, the spec wins**, and the conflict is
 recorded rather than quietly averaged.
 
+## The name
+
+From Adrian Tchaikovsky's [*Service Model*](https://en.wikipedia.org/wiki/Service_Model)
+(2024), in which a robot valet goes looking for a reason to exist and picks up a
+companion called the Wonk.
+
+<details>
+<summary><b>Why the Wonk specifically</b> — mild spoiler for the novel</summary>
+
+<br>
+
+The Wonk is a **Mechanical Turk**: a human passing as a machine.
+
+Which is exactly how this project starts. The hand poses are authored by a human
+placing the fingers and writing down where they landed. The demonstrations are a
+human driving a leader arm while the robot copies. The scripted typist is a
+human's script. **Every rung up to M8 is a person doing the robot's job while the
+robot watches** — that's not a shortcut, that's what imitation learning *is*.
+
+The robot earns its way out of the Turk. It doesn't start there.
+
+</details>
+
 ## Standing on
 
 [LeRobot](https://github.com/huggingface/lerobot) ·
